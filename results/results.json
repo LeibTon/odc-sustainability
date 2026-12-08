@@ -1,0 +1,1080 @@
+{
+ "satellite_size": {
+  "heavy data center": {
+   "array_area_m2": 563.9809953984137,
+   "radiator_area_m2": 249.54901657692358,
+   "mass_kg": 3400.0,
+   "cross_section_m2": 406.76500598766864,
+   "area_to_mass": 0.11963676646696136
+  },
+  "light data center": {
+   "array_area_m2": 563.9809953984137,
+   "radiator_area_m2": 249.54901657692358,
+   "mass_kg": 1000.0,
+   "cross_section_m2": 406.76500598766864,
+   "area_to_mass": 0.4067650059876686
+  },
+  "communications": {
+   "array_area_m2": 116.0,
+   "radiator_area_m2": 0.0,
+   "mass_kg": 800.0,
+   "cross_section_m2": 58.0,
+   "area_to_mass": 0.0725
+  }
+ },
+ "congestion": {
+  "bin_edges_km": [
+   500,
+   550,
+   600,
+   650,
+   700,
+   750,
+   800,
+   850,
+   900,
+   950,
+   1000,
+   1050
+  ],
+  "shell_volume_km3": [
+   29941582616.49935,
+   30376890302.544624,
+   30815339581.24349,
+   31256930452.59594,
+   31701662916.601727,
+   32149536973.261612,
+   32600552622.574833,
+   33054709864.541645,
+   33512008699.16205,
+   33972449126.43604,
+   34436031146.36362
+  ],
+  "operational_today": [
+   844.575,
+   765.4075,
+   633.1,
+   129.0425,
+   46.575,
+   144.1825,
+   86.255,
+   62.8175,
+   99.8975,
+   98.955,
+   34.48
+  ],
+  "inactive_today": [
+   254.4825,
+   391.685,
+   595.4725,
+   759.2375,
+   1035.3825,
+   1616.405,
+   1498.5775,
+   1110.23,
+   802.1025,
+   796.4725,
+   432.85
+  ],
+  "proposed": [
+   16270.329670329671,
+   16270.329670329671,
+   33870.329670329666,
+   143135.95467032967,
+   422570.03800366295,
+   37203.663003663,
+   37203.663003663,
+   5317.948717948718,
+   36536.69871794872,
+   463201.02728937723,
+   16490.786813186813
+  ],
+  "increase_factor": [
+   14.803893035923661,
+   14.061390658335156,
+   27.568848944876812,
+   161.138328759321,
+   390.56066250630266,
+   21.131391086022706,
+   23.474823366925527,
+   4.53344704110338,
+   40.506317869122746,
+   517.2959589574558,
+   35.28724201995765
+  ]
+ },
+ "close_approaches": {
+  "per_satellite": {
+   "707-744 km": {
+    "today": {
+     "approaches": 39.459050849624674,
+     "collisions": {
+      "communications": 0.0007909720820191597,
+      "data center": 0.005267592240894684
+     },
+     "maneuvers": {
+      "threshold 3e-07, uncertainty 100 m": {
+       "communications": 6.397780488673481,
+       "data center": 7.8988698655298775
+      },
+      "threshold 3e-07, uncertainty 200 m": {
+       "communications": 21.214973179655697,
+       "data center": 27.219330687081268
+      },
+      "threshold 3e-07, uncertainty 500 m": {
+       "communications": 96.43761979078589,
+       "data center": 133.96485421219597
+      },
+      "threshold 1e-05, uncertainty 100 m": {
+       "communications": 3.6304715611234424,
+       "data center": 5.13156093797983
+      },
+      "threshold 1e-05, uncertainty 200 m": {
+       "communications": 10.145737469455476,
+       "data center": 16.150094976881068
+      },
+      "threshold 1e-05, uncertainty 500 m": {
+       "communications": 27.254896602034655,
+       "data center": 64.78213102344445
+      },
+      "threshold 1e-04, uncertainty 100 m": {
+       "communications": 1.8133151157226246,
+       "data center": 3.3144044925790213
+      },
+      "threshold 1e-04, uncertainty 200 m": {
+       "communications": 2.87711168785229,
+       "data center": 8.881469195277873
+      },
+      "threshold 1e-04, uncertainty 500 m": {
+       "communications": 6.113544087154362e-05,
+       "data center": 19.35321988842445
+      }
+     }
+    },
+    "added_by_fleets": {
+     "SpaceX satellite": {
+      "same direction": {
+       "approaches": 553.47334750376,
+       "collisions": {
+        "communications": 0.13600106009854807,
+        "data center": 0.28664898901406505
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 117.55995479554623,
+         "data center": 125.8133023293204
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 408.8576607282158,
+         "data center": 441.8710508633127
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 2048.2178808942913,
+         "data center": 2254.5515692386452
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 78.7442280426375,
+         "data center": 86.99757557641169
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 253.59475371658093,
+         "data center": 286.6081438516779
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 1077.8247120715719,
+         "data center": 1284.1584004159265
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 53.255838456004064,
+         "data center": 61.50918598977824
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 151.6411953700474,
+         "data center": 184.65458550514404
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 440.61497240573675,
+         "data center": 646.9486607500913
+        }
+       }
+      },
+      "both directions": {
+       "approaches": 2162.233064455018,
+       "collisions": {
+        "communications": 0.5313101168688467,
+        "data center": 1.1198405934706797
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 459.26695921530404,
+         "data center": 491.5099949648142
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 1597.2685164867382,
+         "data center": 1726.2406594847796
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 8001.694110930133,
+         "data center": 8807.770004667884
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 307.62705065508175,
+         "data center": 339.87008640459175
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 990.7088822458485,
+         "data center": 1119.6810252438893
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 4210.696396924569,
+         "data center": 5016.772290662323
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 208.05253821922247,
+         "data center": 240.2955739687326
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 592.4108325024123,
+         "data center": 721.3829755004529
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 1721.3335860280908,
+         "data center": 2527.4094797658454
+        }
+       }
+      },
+      "any local time": {
+       "approaches": 1206.287021083118,
+       "collisions": {
+        "communications": 0.29641231034943233,
+        "data center": 0.6247472558774205
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 256.2201925505041,
+         "data center": 274.20824212033915
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 891.0992585844455,
+         "data center": 963.0514568637861
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 4464.06074875424,
+         "data center": 4913.761988000115
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 171.62188694623214,
+         "data center": 189.60993651606714
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 552.7060361673572,
+         "data center": 624.6582344466974
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 2349.103108647439,
+         "data center": 2798.8043478933137
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 116.07031669386843,
+         "data center": 134.0583662637035
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 330.49975515790277,
+         "data center": 402.4519534372427
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 960.3138523383471,
+         "data center": 1410.0150915842223
+        }
+       }
+      }
+     },
+     "outside satellite": {
+      "same direction": {
+       "approaches": 7791.709548326825,
+       "collisions": {
+        "communications": 1.9146012420141483,
+        "data center": 4.035398768147456
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 1654.990301543119,
+         "data center": 1771.1796123285515
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 5755.832965346117,
+         "data center": 6220.590208487847
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 28834.484788826005,
+         "data center": 31739.21755846181
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 1108.548688536941,
+         "data center": 1224.7379993223728
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 3570.066513321402,
+         "data center": 4034.823756463132
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 15173.44446367154,
+         "data center": 18078.177233307346
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 749.7272034386064,
+         "data center": 865.9165142240383
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 2134.780572928066,
+         "data center": 2599.5378160697946
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 6202.907336213178,
+         "data center": 9107.640105848992
+        }
+       }
+      },
+      "both directions": {
+       "approaches": 22289.001009576834,
+       "collisions": {
+        "communications": 5.476917324947548,
+        "data center": 11.54368071081376
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 4734.27304664555,
+         "data center": 5066.644735982283
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 16465.162873416444,
+         "data center": 17794.649630763382
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 82484.06291104386,
+         "data center": 90793.35514446217
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 3171.1195963754567,
+         "data center": 3503.491285712188
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 10212.549072336073,
+         "data center": 11542.035829683002
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 43405.226654291495,
+         "data center": 51714.51888770982
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 2144.673167127839,
+         "data center": 2477.0448564645712
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 6106.763355345602,
+         "data center": 7436.250112692534
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 17744.065923101058,
+         "data center": 26053.358156519385
+        }
+       }
+      },
+      "any local time": {
+       "approaches": 13537.794641383833,
+       "collisions": {
+        "communications": 3.32654576941871,
+        "data center": 7.011349624936254
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 2875.4817792949984,
+         "data center": 3077.3562227892226
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 10000.537647312032,
+         "data center": 10808.035421288929
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 50098.80453578461,
+         "data center": 55145.665623140194
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 1926.0605650541866,
+         "data center": 2127.9350085484098
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 6202.8527903487875,
+         "data center": 7010.350564325683
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 26363.27417976432,
+         "data center": 31410.1352671199
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 1302.6220823888843,
+         "data center": 1504.4965258831087
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 3709.098859687582,
+         "data center": 4516.596633664475
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 10777.312113131778,
+         "data center": 15824.173200487367
+        }
+       }
+      }
+     }
+    }
+   },
+   "967-1002 km": {
+    "today": {
+     "approaches": 30.34017499009052,
+     "collisions": {
+      "communications": 0.0007095008577225194,
+      "data center": 0.004299906835934615
+     },
+     "maneuvers": {
+      "threshold 3e-07, uncertainty 100 m": {
+       "communications": 5.006126613898364,
+       "data center": 6.108620798347244
+      },
+      "threshold 3e-07, uncertainty 200 m": {
+       "communications": 16.659673375261296,
+       "data center": 21.069650113056756
+      },
+      "threshold 3e-07, uncertainty 500 m": {
+       "communications": 76.3225374485231,
+       "data center": 103.88489205974484
+      },
+      "threshold 1e-05, uncertainty 100 m": {
+       "communications": 2.8783350095469364,
+       "data center": 3.9808291939958114
+      },
+      "threshold 1e-05, uncertainty 200 m": {
+       "communications": 8.148506957855489,
+       "data center": 12.558483695650958
+      },
+      "threshold 1e-05, uncertainty 500 m": {
+       "communications": 23.12774733973685,
+       "data center": 50.69010195095856
+      },
+      "threshold 1e-04, uncertainty 100 m": {
+       "communications": 1.481118316526673,
+       "data center": 2.5836125009755437
+      },
+      "threshold 1e-04, uncertainty 200 m": {
+       "communications": 2.5596401857744357,
+       "data center": 6.969616923569918
+      },
+      "threshold 1e-04, uncertainty 500 m": {
+       "communications": 0.0,
+       "data center": 15.75968462545208
+      }
+     }
+    },
+    "added_by_fleets": {
+     "SpaceX satellite": {
+      "same direction": {
+       "approaches": 66.3573386502036,
+       "collisions": {
+        "communications": 0.016305515780386772,
+        "data center": 0.034367082215491125
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 14.094564385537447,
+         "data center": 15.084079381637158
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 49.018993190973774,
+         "data center": 52.97705317537262
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 245.56609304656996,
+         "data center": 270.30396794906267
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 9.440847387757296,
+         "data center": 10.430362383856998
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 30.404125199853137,
+         "data center": 34.36218518425198
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 129.2231681020659,
+         "data center": 153.96104300455866
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 6.384979012022963,
+         "data center": 7.374494008122672
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 18.18065169691583,
+         "data center": 22.13871168131466
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 52.826458708707676,
+         "data center": 77.56433361120042
+        }
+       }
+      },
+      "both directions": {
+       "approaches": 254.53652999016356,
+       "collisions": {
+        "communications": 0.06254544698240039,
+        "data center": 0.1318268337904616
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 54.06457798630586,
+         "data center": 57.86020509558682
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 188.02930744727237,
+         "data center": 203.2118158843964
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 941.9537081920583,
+         "data center": 1036.8443859240822
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 36.21363639843725,
+         "data center": 40.009263507718195
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 116.62554109579789,
+         "data center": 131.8080495329218
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 495.6801684953424,
+         "data center": 590.5708462273662
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 24.491796006881593,
+         "data center": 28.287423116162547
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 69.73817952957538,
+         "data center": 84.9206879666992
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 202.63415870645136,
+         "data center": 297.52483643847546
+        }
+       }
+      },
+      "any local time": {
+       "approaches": 135.1530041738592,
+       "collisions": {
+        "communications": 0.033210184241118254,
+        "data center": 0.06999699657333047
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 28.707039160640367,
+         "data center": 30.722429276011574
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 99.83920883659073,
+         "data center": 107.90076929807562
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 500.155610119236,
+         "data center": 550.5403630035162
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 19.228602477993046,
+         "data center": 21.24399259336425
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 61.92546210600142,
+         "data center": 69.98702256748628
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 263.1946930530528,
+         "data center": 313.579445937333
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 13.00457662431124,
+         "data center": 15.019966739682445
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 37.02935869127423,
+         "data center": 45.09091915275906
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 107.59404671100773,
+         "data center": 157.978799595288
+        }
+       }
+      }
+     },
+     "outside satellite": {
+      "same direction": {
+       "approaches": 7240.197410097198,
+       "collisions": {
+        "communications": 1.7790820958895255,
+        "data center": 3.7497655076381338
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 1537.8469154489412,
+         "data center": 1645.8121240866672
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 5348.424074354757,
+         "data center": 5780.284908905663
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 26793.524680905924,
+         "data center": 29492.654896849064
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 1030.0834873183014,
+         "data center": 1138.048695956027
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 3317.370361832198,
+         "data center": 3749.2311963831007
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 14099.438977639917,
+         "data center": 16798.56919358306
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 696.6600747818233,
+         "data center": 804.6252834195489
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 1983.6767116862861,
+         "data center": 2415.5375462371885
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 5763.853664227961,
+         "data center": 8462.983880171108
+        }
+       }
+      },
+      "both directions": {
+       "approaches": 18482.59345424847,
+       "collisions": {
+        "communications": 4.541595931376263,
+        "data center": 9.572306872432206
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 3925.7768432492553,
+         "data center": 4201.3877065209235
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 13653.32216623733,
+         "data center": 14755.765619324018
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 68397.83445585755,
+         "data center": 75288.10603764925
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 2629.571162450264,
+         "data center": 2905.1820257219338
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 8468.499443041366,
+         "data center": 9570.94289612805
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 35992.69243588274,
+         "data center": 42882.9640176745
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 1778.4162790978262,
+         "data center": 2054.027142369496
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 5063.879909631619,
+         "data center": 6166.323362718297
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 14713.82035207181,
+         "data center": 21604.091933863572
+        }
+       }
+      },
+      "any local time": {
+       "approaches": 11999.750188080887,
+       "collisions": {
+        "communications": 2.9486130702719433,
+        "data center": 6.2147821125413
+       },
+       "maneuvers": {
+        "threshold 3e-07, uncertainty 100 m": {
+         "communications": 2548.794979976976,
+         "data center": 2727.734235258878
+        },
+        "threshold 3e-07, uncertainty 200 m": {
+         "communications": 8864.365038261192,
+         "data center": 9580.122059388803
+        },
+        "threshold 3e-07, uncertainty 500 m": {
+         "communications": 44407.0216069888,
+         "data center": 48880.502989036315
+        },
+        "threshold 1e-05, uncertainty 100 m": {
+         "communications": 1707.238604219337,
+         "data center": 1886.1778595012386
+        },
+        "threshold 1e-05, uncertainty 200 m": {
+         "communications": 5498.139535230636,
+         "data center": 6213.896556358242
+        },
+        "threshold 1e-05, uncertainty 500 m": {
+         "communications": 23368.112213047818,
+         "data center": 27841.593595095346
+        },
+        "threshold 1e-04, uncertainty 100 m": {
+         "communications": 1154.629686164786,
+         "data center": 1333.5689414466872
+        },
+        "threshold 1e-04, uncertainty 200 m": {
+         "communications": 3287.7038630124352,
+         "data center": 4003.4608841400386
+        },
+        "threshold 1e-04, uncertainty 500 m": {
+         "communications": 9552.88926168405,
+         "data center": 14026.370643731576
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "between_operators": {
+   "same direction": {
+    "approaches_per_year": 441091237.31788254,
+    "maneuvers_per_year": {
+     "threshold 3e-07, uncertainty 100 m": 100267059.7342752,
+     "threshold 3e-07, uncertainty 200 m": 352149655.33444685,
+     "threshold 3e-07, uncertainty 500 m": 1796767533.1750128,
+     "threshold 1e-05, uncertainty 100 m": 69332820.50116195,
+     "threshold 1e-05, uncertainty 200 m": 228412698.40199372,
+     "threshold 1e-05, uncertainty 500 m": 1023411552.3471813,
+     "threshold 1e-04, uncertainty 100 m": 49019818.34719284,
+     "threshold 1e-04, uncertainty 200 m": 147160689.78611726,
+     "threshold 1e-04, uncertainty 500 m": 515586498.4979538
+    },
+    "speed_between_sun_synchronous": 0.3253028873914944,
+    "speed_with_30_degree_shells": 11.470720016583655
+   },
+   "both directions": {
+    "approaches_per_year": 949488002.6851715,
+    "maneuvers_per_year": {
+     "threshold 3e-07, uncertainty 100 m": 215833737.3943386,
+     "threshold 3e-07, uncertainty 200 m": 758033360.4514793,
+     "threshold 3e-07, uncertainty 500 m": 3867701445.935619,
+     "threshold 1e-05, uncertainty 100 m": 149245044.30981332,
+     "threshold 1e-05, uncertainty 200 m": 491678588.1133781,
+     "threshold 1e-05, uncertainty 500 m": 2202984118.8224874,
+     "threshold 1e-04, uncertainty 100 m": 105519505.890622,
+     "threshold 1e-04, uncertainty 200 m": 316776434.4366127,
+     "threshold 1e-04, uncertainty 500 m": 1109845658.342704
+    },
+    "speed_between_sun_synchronous": 12.913381012946775,
+    "speed_with_30_degree_shells": 11.519844389501186
+   },
+   "any local time": {
+    "approaches_per_year": 625977138.1300884,
+    "maneuvers_per_year": {
+     "threshold 3e-07, uncertainty 100 m": 142294568.08716258,
+     "threshold 3e-07, uncertainty 200 m": 499755186.20627373,
+     "threshold 3e-07, uncertainty 500 m": 2549892863.755502,
+     "threshold 1e-05, uncertainty 100 m": 98394066.54212612,
+     "threshold 1e-05, uncertainty 200 m": 324153180.0261279,
+     "threshold 1e-05, uncertainty 500 m": 1452380325.129591,
+     "threshold 1e-04, uncertainty 100 m": 69566754.0058578,
+     "threshold 1e-04, uncertainty 200 m": 208843929.8810545,
+     "threshold 1e-04, uncertainty 500 m": 731697511.7228829
+    },
+    "speed_between_sun_synchronous": 11.730848798097071,
+    "speed_with_30_degree_shells": 11.448228184079166
+   }
+  },
+  "trigger_distance_m": {
+   "communications": 733.5820174425595,
+   "data center": 830.629766354697
+  }
+ },
+ "failure_risk": {
+  "heavy data center": {
+   "five_year_altitude_km": 740,
+   "risk_by_altitude": {
+    "500": 0.00013705390779061855,
+    "525": 0.0002483104390640367,
+    "550": 0.0004489313361948355,
+    "575": 0.0007944903935143133,
+    "600": 0.0014245816125536548,
+    "625": 0.0024827143430339316,
+    "650": 0.0040065722702198325,
+    "675": 0.006201597257243785,
+    "700": 0.009572784162164893,
+    "725": 0.014700341105160053,
+    "750": 0.022755295141343224,
+    "775": 0.03580084351994839,
+    "800": 0.05309883771538282,
+    "825": 0.07306823054419131,
+    "850": 0.09626616264474486,
+    "875": 0.12044299234566658,
+    "900": 0.14438064764053282,
+    "925": 0.16737333972059765,
+    "950": 0.1926853036171342,
+    "975": 0.224262508175323,
+    "1000": 0.2579014447782074
+   },
+   "risk_at_group_altitude": {
+    "725.5": 0.014825046949695109,
+    "984.5": 0.23706742548439397
+   }
+  },
+  "light data center": {
+   "five_year_altitude_km": 850,
+   "risk_by_altitude": {
+    "500": 4.0311922904323616e-05,
+    "525": 7.303888347365284e-05,
+    "550": 0.00013205955467410213,
+    "575": 0.00023373919881586325,
+    "600": 0.0004192054305065529,
+    "625": 0.0007308508538608205,
+    "650": 0.0011800737776711534,
+    "675": 0.0018280056989903315,
+    "700": 0.0028250894873314003,
+    "725": 0.00434625166489222,
+    "750": 0.006747191481356385,
+    "775": 0.010665484242715184,
+    "800": 0.01591915296640023,
+    "825": 0.022069104566381004,
+    "850": 0.029331920530452527,
+    "875": 0.03704264019336767,
+    "900": 0.04482591927981838,
+    "925": 0.0524480425059608,
+    "950": 0.061012817028308075,
+    "975": 0.07196753108513443,
+    "1000": 0.08398946923673856
+   },
+   "risk_at_group_altitude": {
+    "725.5": 0.004383316945516635,
+    "984.5": 0.07649956290048177
+   }
+  },
+  "communications": {
+   "five_year_altitude_km": 695,
+   "risk_by_altitude": {
+    "500": 3.676270499464174e-05,
+    "525": 6.51730904729364e-05,
+    "550": 0.00011624481777139373,
+    "575": 0.00020462308887458924,
+    "600": 0.00036918758461779166,
+    "625": 0.0006467342090068495,
+    "650": 0.0010350877999374397,
+    "675": 0.0015843272210339654,
+    "700": 0.002426544382078899,
+    "725": 0.003704402155267017,
+    "750": 0.005741790258170676,
+    "775": 0.00910398056802686,
+    "800": 0.013587419855169758,
+    "825": 0.018807025901413255,
+    "850": 0.025052828066514765,
+    "875": 0.03171649492553408,
+    "900": 0.03839005670302953,
+    "925": 0.0449065854897196,
+    "950": 0.052500642213374915,
+    "975": 0.0626385020387823,
+    "1000": 0.07390446789574279
+   },
+   "risk_at_group_altitude": {
+    "725.5": 0.003735504497262898,
+    "984.5": 0.06688465582276537
+   }
+  }
+ },
+ "size_versus_mass": {
+  "communications": {
+   "panel_area_m2": 116.0,
+   "cross_section_m2": 58.0,
+   "approaches_per_year": 39.459050849624674,
+   "collisions_per_year_without_maneuvers": 0.0007909720820191597,
+   "maneuvers_per_year": {
+    "threshold 3e-07, uncertainty 100 m": 6.397780488673481,
+    "threshold 3e-07, uncertainty 200 m": 21.214973179655697,
+    "threshold 3e-07, uncertainty 500 m": 96.43761979078589,
+    "threshold 1e-05, uncertainty 100 m": 3.6304715611234424,
+    "threshold 1e-05, uncertainty 200 m": 10.145737469455476,
+    "threshold 1e-05, uncertainty 500 m": 27.254896602034655,
+    "threshold 1e-04, uncertainty 100 m": 1.8133151157226246,
+    "threshold 1e-04, uncertainty 200 m": 2.87711168785229,
+    "threshold 1e-04, uncertainty 500 m": 6.113544087154362e-05
+   },
+   "five_year_altitude_km": 695,
+   "after_failure": {
+    "550.0": {
+     "collision_risk": 0.00011624481777139373,
+     "lifetime_years": 0.7347007640395903
+    },
+    "725.5": {
+     "collision_risk": 0.003735504497262898,
+     "lifetime_years": 7.364341070687594
+    },
+    "984.5": {
+     "collision_risk": 0.06688465582276537,
+     "lifetime_years": 92.3490852096661
+    }
+   }
+  },
+  "data center": {
+   "panel_area_m2": 813.5300119753373,
+   "cross_section_m2": 406.76500598766864,
+   "approaches_per_year": 39.459050849624674,
+   "collisions_per_year_without_maneuvers": 0.005267592240894684,
+   "maneuvers_per_year": {
+    "threshold 3e-07, uncertainty 100 m": 7.8988698655298775,
+    "threshold 3e-07, uncertainty 200 m": 27.219330687081268,
+    "threshold 3e-07, uncertainty 500 m": 133.96485421219597,
+    "threshold 1e-05, uncertainty 100 m": 5.13156093797983,
+    "threshold 1e-05, uncertainty 200 m": 16.150094976881068,
+    "threshold 1e-05, uncertainty 500 m": 64.78213102344445,
+    "threshold 1e-04, uncertainty 100 m": 3.3144044925790213,
+    "threshold 1e-04, uncertainty 200 m": 8.881469195277873,
+    "threshold 1e-04, uncertainty 500 m": 19.35321988842445
+   },
+   "five_year_altitude_km": 875,
+   "after_failure": {
+    "550.0": {
+     "collision_risk": 0.00010564903899101807,
+     "lifetime_years": 0.10475985811716573
+    },
+    "725.5": {
+     "collision_risk": 0.003508193335323373,
+     "lifetime_years": 1.0500701284830514
+    },
+    "984.5": {
+     "collision_risk": 0.061682784985400474,
+     "lifetime_years": 13.167914799246551
+    }
+   }
+  }
+ },
+ "fleet_totals": {
+  "heavy data center": {
+   "spacex_layout": {
+    "groups": [
+     {
+      "name": "30deg-low",
+      "satellites": 249750,
+      "collision_risk": 0.006262157385843237,
+      "lifetime_years": 3.3717237531484403
+     },
+     {
+      "name": "SSO-low",
+      "satellites": 244882,
+      "collision_risk": 0.014825046949695109,
+      "lifetime_years": 4.462798046052969
+     },
+     {
+      "name": "30deg-high",
+      "satellites": 249750,
+      "collision_risk": 0.13366402195534466,
+      "lifetime_years": 46.75472957168192
+     },
+     {
+      "name": "SSO-high",
+      "satellites": 253858,
+      "collision_risk": 0.23706742548439397,
+      "lifetime_years": 55.96363789679784
+     }
+    ],
+    "by_failure_share": {
+     "0.0001": {
+      "expected_collisions": 29.62752388086426,
+      "object_years": 2781.875781819523
+     },
+     "0.001": {
+      "expected_collisions": 296.2752388086426,
+      "object_years": 27818.757818195234
+     },
+     "0.01": {
+      "expected_collisions": 2962.752388086426,
+      "object_years": 278187.57818195235
+     }
+    },
+    "allowed_failure_share": {
+     "100 object-years": 3.59469681045908e-06,
+     "object-years scaled to fleet size": 0.000478449352543023,
+     "one expected collision": 3.3752398749929864e-06
+    }
+   },
+   "all_at_one_altitude": {
+    "575": 2.38347118054294,
+    "725": 44.10102331548016,
+    "985": 713.2230586132848
+   },
+   "split_over_authorized_bands": 196.4837349134605
+  },
+  "light data center": {
+   "spacex_layout": {
+    "groups": [
+     {
+      "name": "30deg-low",
+      "satellites": 249750,
+      "collision_risk": 0.0018458962739850149,
+      "lifetime_years": 0.991683456808365
+     },
+     {
+      "name": "SSO-low",
+      "satellites": 244882,
+      "collision_risk": 0.004383316945516635,
+      "lifetime_years": 1.3125876606038147
+     },
+     {
+      "name": "30deg-high",
+      "satellites": 249750,
+      "collision_risk": 0.04132267354857888,
+      "lifetime_years": 13.751391050494682
+     },
+     {
+      "name": "SSO-high",
+      "satellites": 253858,
+      "collision_risk": 0.07649956290048177,
+      "lifetime_years": 16.45989349905819
+     }
+    ],
+    "by_failure_share": {
+     "0.0001": {
+      "expected_collisions": 9.382431531668352,
+      "object_years": 818.1987593586833
+     },
+     "0.001": {
+      "expected_collisions": 93.82431531668351,
+      "object_years": 8181.987593586833
+     },
+     "0.01": {
+      "expected_collisions": 938.2431531668351,
+      "object_years": 81819.87593586833
+     }
+    },
+    "allowed_failure_share": {
+     "100 object-years": 1.2221969155560871e-05,
+     "object-years scaled to fleet size": 0.0016267277986462781,
+     "one expected collision": 1.065821793236346e-05
+    }
+   },
+   "all_at_one_altitude": {
+    "575": 0.7012175964475897,
+    "725": 13.03875499467666,
+    "985": 230.2183479444697
+   },
+   "split_over_authorized_bands": 62.19470795988763
+  }
+ }
+}
